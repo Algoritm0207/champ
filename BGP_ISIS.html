@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<!-- saved from url=(0540)file:///C:/Users/boo9564/Downloads/%D0%A0%D0%A72027%20%D0%A1%D0%B8%D0%A1%D0%90_%202.%20%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0%20%D0%BE%D0%B1%D0%BC%D0%B5%D0%BD%D0%B0%20%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%BD%D0%BE%D0%B9%20%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%B5%D0%B9%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB%D1%83%20BGP%20%D0%BC%D0%B5%D0%B6%D0%B4%D1%83%20%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%D0%B0%D0%BC%D0%B8%20_%20EduNet.html -->
+<html dir="ltr" lang="ru" xml:lang="ru" class="yui3-js-enabled"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script crossorigin="anonymous" src="./BGP_ISIS_files/tag_phono.js" type="text/javascript" charset="utf-8" async=""></script><script async="" src="./BGP_ISIS_files/tag.js"></script><script crossorigin="anonymous" src="./BGP_ISIS_files/tag_phono(1).js" type="text/javascript" charset="utf-8" async=""></script>
+    <title>РЧ2027 СиСА: 2.	Настройка обмена маршрутной информацией по протоколу BGP между маршрутизаторами | EduNet</title>
+    <link rel="shortcut icon" href="https://edunet.au-team.ru/pluginfile.php/1/theme_moove/favicon/1792073663/logo.ico">
+    
+<meta name="keywords" content="moodle, РЧ2027 СиСА: 2.	Настройка обмена маршрутной информацией по протоколу BGP между маршрутизаторами | EduNet">
+<link rel="stylesheet" type="text/css" href="./BGP_ISIS_files/combo"><script async="" src="./BGP_ISIS_files/tag(1).js"></script><script id="firstthemesheet" type="text/css">/** Required in order to fix style inclusion problems in IE with YUI **/</script><link rel="stylesheet" type="text/css" href="./BGP_ISIS_files/styles.php">
+<script>
+//<![CDATA[
+var M = {}; M.yui = {};
+M.pageloadstarttime = new Date();
+M.cfg = {"wwwroot":"https:\/\/edunet.au-team.ru","apibase":"https:\/\/edunet.au-team.ru\/r.php\/api","homeurl":{},"sesskey":"E0muw8NIZ5","sessiontimeout":"28800","sessiontimeoutwarning":"1200","themerev":"1792073663","slasharguments":1,"theme":"moove","iconsystemmodule":"core\/icon_system_fontawesome","jsrev":"1792073664","admin":"admin","svgicons":true,"usertimezone":"\u0415\u0432\u0440\u043e\u043f\u0430\/\u041c\u043e\u0441\u043a\u0432\u0430","language":"ru","courseId":117,"courseContextId":2146,"contextid":2473,"contextInstanceId":1472,"langrev":1792073664,"templaterev":"1792073664","siteId":1,"userId":490,"deprecationignorelist":[],"traceId":null};var yui1ConfigFn = function(me) {if(/-skin|reset|fonts|grids|base/.test(me.name)){me.type='css';me.path=me.path.replace(/\.js/,'.css');me.path=me.path.replace(/\/yui2-skin/,'/assets/skins/sam/yui2-skin')}};
+var yui2ConfigFn = function(me) {var parts=me.name.replace(/^moodle-/,'').split('-'),component=parts.shift(),module=parts[0],min='-min';if(/-(skin|core)$/.test(me.name)){parts.pop();me.type='css';min=''}
+if(module){var filename=parts.join('-');me.path=component+'/'+module+'/'+filename+min+'.'+me.type}else{me.path=component+'/'+component+'.'+me.type}};
+YUI_config = {"debug":false,"base":"https:\/\/edunet.au-team.ru\/lib\/yuilib\/3.18.1\/","comboBase":"https:\/\/edunet.au-team.ru\/theme\/yui_combo.php?","combine":true,"filter":null,"insertBefore":"firstthemesheet","groups":{"yui2":{"base":"https:\/\/edunet.au-team.ru\/lib\/yuilib\/2in3\/2.9.0\/build\/","comboBase":"https:\/\/edunet.au-team.ru\/theme\/yui_combo.php?","combine":true,"ext":false,"root":"2in3\/2.9.0\/build\/","patterns":{"yui2-":{"group":"yui2","configFn":yui1ConfigFn}}},"moodle":{"name":"moodle","base":"https:\/\/edunet.au-team.ru\/theme\/yui_combo.php?m\/1792073664\/","combine":true,"comboBase":"https:\/\/edunet.au-team.ru\/theme\/yui_combo.php?","ext":false,"root":"m\/1792073664\/","patterns":{"moodle-":{"group":"moodle","configFn":yui2ConfigFn}},"filter":null,"modules":{"moodle-core-lockscroll":{"requires":["plugin","base-build"]},"moodle-core-dragdrop":{"requires":["base","node","io","dom","dd","event-key","event-focus","moodle-core-notification"]},"moodle-core-notification":{"requires":["moodle-core-notification-dialogue","moodle-core-notification-alert","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]},"moodle-core-notification-dialogue":{"requires":["base","node","panel","escape","event-key","dd-plugin","moodle-core-widget-focusafterclose","moodle-core-lockscroll"]},"moodle-core-notification-alert":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-exception":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-ajaxexception":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-blocks":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification"]},"moodle-core-maintenancemodetimer":{"requires":["base","node"]},"moodle-core-event":{"requires":["event-custom"]},"moodle-core-chooserdialogue":{"requires":["base","panel","moodle-core-notification"]},"moodle-core-actionmenu":{"requires":["base","event","node-event-simulate"]},"moodle-core-handlebars":{"condition":{"trigger":"handlebars","when":"after"}},"moodle-core_availability-form":{"requires":["base","node","event","event-delegate","panel","moodle-core-notification-dialogue","json"]},"moodle-course-categoryexpander":{"requires":["node","event-key"]},"moodle-course-dragdrop":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification","moodle-course-coursebase","moodle-course-util"]},"moodle-course-management":{"requires":["base","node","io-base","moodle-core-notification-exception","json-parse","dd-constrain","dd-proxy","dd-drop","dd-delegate","node-event-delegate"]},"moodle-course-util":{"requires":["node"],"use":["moodle-course-util-base"],"submodules":{"moodle-course-util-base":{},"moodle-course-util-section":{"requires":["node","moodle-course-util-base"]},"moodle-course-util-cm":{"requires":["node","moodle-course-util-base"]}}},"moodle-form-shortforms":{"requires":["node","base","selector-css3","moodle-core-event"]},"moodle-form-dateselector":{"requires":["base","node","overlay","calendar"]},"moodle-question-searchform":{"requires":["base","node"]},"moodle-availability_completion-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_date-form":{"requires":["base","node","event","io","moodle-core_availability-form"]},"moodle-availability_grade-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_group-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_grouping-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_profile-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-mod_assign-history":{"requires":["node","transition"]},"moodle-mod_attendance-groupfilter":{"requires":["base","node"]},"moodle-mod_checklist-linkselect":{"requires":["node","event-valuechange"]},"moodle-mod_quiz-dragdrop":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification","moodle-mod_quiz-quizbase","moodle-mod_quiz-util-base","moodle-mod_quiz-util-page","moodle-mod_quiz-util-slot","moodle-course-util"]},"moodle-mod_quiz-modform":{"requires":["base","node","event"]},"moodle-mod_quiz-quizbase":{"requires":["base","node"]},"moodle-mod_quiz-autosave":{"requires":["base","node","event","event-valuechange","node-event-delegate","io-form","datatype-date-format"]},"moodle-mod_quiz-util":{"requires":["node","moodle-core-actionmenu"],"use":["moodle-mod_quiz-util-base"],"submodules":{"moodle-mod_quiz-util-base":{},"moodle-mod_quiz-util-slot":{"requires":["node","moodle-mod_quiz-util-base"]},"moodle-mod_quiz-util-page":{"requires":["node","moodle-mod_quiz-util-base"]}}},"moodle-mod_quiz-questionchooser":{"requires":["moodle-core-chooserdialogue","moodle-mod_quiz-util","querystring-parse"]},"moodle-mod_quiz-toolboxes":{"requires":["base","node","event","event-key","io","moodle-mod_quiz-quizbase","moodle-mod_quiz-util-slot","moodle-core-notification-ajaxexception"]},"moodle-message_airnotifier-toolboxes":{"requires":["base","node","io"]},"moodle-report_eventlist-eventfilter":{"requires":["base","event","node","node-event-delegate","datatable","autocomplete","autocomplete-filters"]},"moodle-report_loglive-fetchlogs":{"requires":["base","event","node","io","node-event-delegate"]},"moodle-gradereport_history-userselector":{"requires":["escape","event-delegate","event-key","handlebars","io-base","json-parse","moodle-core-notification-dialogue"]},"moodle-qbank_editquestion-chooser":{"requires":["moodle-core-chooserdialogue"]},"moodle-tool_lp-dragdrop-reorder":{"requires":["moodle-core-dragdrop"]},"moodle-assignfeedback_editpdf-editor":{"requires":["base","event","node","io","graphics","json","event-move","event-resize","transition","querystring-stringify-simple","moodle-core-notification-dialog","moodle-core-notification-alert","moodle-core-notification-warning","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]}}},"gallery":{"name":"gallery","base":"https:\/\/edunet.au-team.ru\/lib\/yuilib\/gallery\/","combine":true,"comboBase":"https:\/\/edunet.au-team.ru\/theme\/yui_combo.php?","ext":false,"root":"gallery\/1792073664\/","patterns":{"gallery-":{"group":"gallery"}}}},"modules":{"core_filepicker":{"name":"core_filepicker","fullpath":"https:\/\/edunet.au-team.ru\/lib\/javascript.php\/1792073664\/repository\/filepicker.js","requires":["base","node","node-event-simulate","json","async-queue","io-base","io-upload-iframe","io-form","yui2-treeview","panel","cookie","datatable","datatable-sort","resize-plugin","dd-plugin","escape","moodle-core_filepicker","moodle-core-notification-dialogue"]},"core_comment":{"name":"core_comment","fullpath":"https:\/\/edunet.au-team.ru\/lib\/javascript.php\/1792073664\/comment\/comment.js","requires":["base","io-base","node","json","yui2-animation","overlay","escape"]}},"logInclude":[],"logExclude":[],"logLevel":null};
+M.yui.loader = {modules: {}};
+
+//]]>
+</script>
+<script type="importmap">{
+    "imports": {
+        "@moodle/lms/": "https://edunet.au-team.ru/r.php/core/esm/1792073664/@moodle/lms/",
+        "@moodlehq/design-system": "https://edunet.au-team.ru/r.php/core/esm/1792073664/@moodlehq/design-system",
+        "react": "https://edunet.au-team.ru/r.php/core/esm/1792073664/react",
+        "react/": "https://edunet.au-team.ru/r.php/core/esm/1792073664/react/",
+        "react-dom": "https://edunet.au-team.ru/r.php/core/esm/1792073664/react-dom",
+        "react-dom/": "https://edunet.au-team.ru/r.php/core/esm/1792073664/react-dom/"
+    }
+}</script>
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a);
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=108983562', 'ym');
+
+    ym(108983562, 'init', {
+        ssr: true,
+        webvisor: true,
+        clickmap: true,
+        ecommerce: 'dataLayer',
+        referrer: document.referrer,
+        url: location.href,
+        accurateTrackBounce: true,
+        trackLinks: true
+    });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/108983562" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+                       <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+                       <link href="./BGP_ISIS_files/css2" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="core/first" src="./BGP_ISIS_files/requirejs.php"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="jqueryprivate" src="./BGP_ISIS_files/javascript.php"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="jquery" src="./BGP_ISIS_files/javascript(1).php"></script><script type="text/javascript">
+                                        require(['core_courseformat/local/courseindex/cm'], function(component) {
+                                            component.init('#course-index-cm-1733');
+                                        });
+                                        ;
+
+                                        require(['core_courseformat/local/courseindex/cm'], function(component) {
+                                            component.init('#course-index-cm-1740');
+                                        });
+                                        ;
+
+                                        require(['core_courseformat/local/courseindex/cm'], function(component) {
+                                            component.init('#course-index-cm-1744');
+                                        });
+                                        ;
+
+                            require(['core_courseformat/local/courseindex/section'], function(component) {
+                                component.init('#course-index-section-1034');
+                            });
+                            ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1751');
+                });
+                ;
+
+                                        require(['core_courseformat/local/courseindex/cm'], function(component) {
+                                            component.init('#course-index-cm-1736');
+                                        });
+                                        ;
+
+                                        require(['core_courseformat/local/courseindex/cm'], function(component) {
+                                            component.init('#course-index-cm-1738');
+                                        });
+                                        ;
+
+                                        require(['core_courseformat/local/courseindex/cm'], function(component) {
+                                            component.init('#course-index-cm-1737');
+                                        });
+                                        ;
+
+                                        require(['core_courseformat/local/courseindex/cm'], function(component) {
+                                            component.init('#course-index-cm-1739');
+                                        });
+                                        ;
+
+                            require(['core_courseformat/local/courseindex/section'], function(component) {
+                                component.init('#course-index-section-1030');
+                            });
+                            ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1735');
+                });
+                ;
+
+                                        require(['core_courseformat/local/courseindex/cm'], function(component) {
+                                            component.init('#course-index-cm-1742');
+                                        });
+                                        ;
+
+                                        require(['core_courseformat/local/courseindex/cm'], function(component) {
+                                            component.init('#course-index-cm-1743');
+                                        });
+                                        ;
+
+                            require(['core_courseformat/local/courseindex/section'], function(component) {
+                                component.init('#course-index-section-1031');
+                            });
+                            ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1741');
+                });
+                ;
+
+                                        require(['core_courseformat/local/courseindex/cm'], function(component) {
+                                            component.init('#course-index-cm-1747');
+                                        });
+                                        ;
+
+                                        require(['core_courseformat/local/courseindex/cm'], function(component) {
+                                            component.init('#course-index-cm-1748');
+                                        });
+                                        ;
+
+                                        require(['core_courseformat/local/courseindex/cm'], function(component) {
+                                            component.init('#course-index-cm-1749');
+                                        });
+                                        ;
+
+                                        require(['core_courseformat/local/courseindex/cm'], function(component) {
+                                            component.init('#course-index-cm-1750');
+                                        });
+                                        ;
+
+                            require(['core_courseformat/local/courseindex/section'], function(component) {
+                                component.init('#course-index-section-1032');
+                            });
+                            ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1745');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1466');
+                });
+                ;
+
+    require(['core_courseformat/local/courseindex/section'], function(component) {
+        component.init('#course-index-section-963');
+    });
+    ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1467');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1468');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1469');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1470');
+                });
+                ;
+
+    require(['core_courseformat/local/courseindex/section'], function(component) {
+        component.init('#course-index-section-964');
+    });
+    ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1471');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1472');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1474');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1475');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1476');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1477');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1478');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1479');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1480');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1481');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1482');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1483');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1484');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1485');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1486');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1487');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1488');
+                });
+                ;
+
+    require(['core_courseformat/local/courseindex/section'], function(component) {
+        component.init('#course-index-section-983');
+    });
+    ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1489');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1490');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1491');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1492');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1493');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1494');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1495');
+                });
+                ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1496');
+                });
+                ;
+
+    require(['core_courseformat/local/courseindex/section'], function(component) {
+        component.init('#course-index-section-984');
+    });
+    ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1498');
+                });
+                ;
+
+    require(['core_courseformat/local/courseindex/section'], function(component) {
+        component.init('#course-index-section-985');
+    });
+    ;
+
+                require(['core_courseformat/local/courseindex/cm'], function(component) {
+                    component.init('#course-index-cm-1746');
+                });
+                ;
+
+    require(['core_courseformat/local/courseindex/section'], function(component) {
+        component.init('#course-index-section-1033');
+    });
+    ;
+
+require(['core_courseformat/local/courseindex/courseindex'], function(component) {
+    component.init('#course-index');
+});
+</script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="core/first" src="./BGP_ISIS_files/requirejs(1).php"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="jqueryprivate" src="./BGP_ISIS_files/javascript(2).php"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="jquery" src="./BGP_ISIS_files/javascript(3).php"></script></head>
+<body id="page-mod-page-view" class="format-topics limitedwidth path-mod path-mod-page chrome dir-ltr lang-ru yui-skin-sam yui3-skin-sam edunet-au-team-ru pagelayout-incourse course-117 context-2473 cmid-1472 cm-type-page category-103 theme uses-drawers drawer-open-index jsenabled scrolled" data-bs-theme="light">
+<div id="accessibilitybar" class="fixed-top">
+    <div class="container-fluid">
+        
+    </div>
+</div>
+
+
+<div class="toast-wrapper mx-auto py-0 fixed-top" role="status" aria-live="polite"></div>
+
+<div id="page-wrapper" class="d-print-block">
+
+    <script src="./BGP_ISIS_files/javascript(4).php"></script>
+<script src="./BGP_ISIS_files/combo(1)"></script><script src="./BGP_ISIS_files/javascript(5).php"></script>
+<script type="module" src="./BGP_ISIS_files/react_autoinit.js"></script>
+<script>
+//<![CDATA[
+document.body.className += ' jsenabled';
+//]]>
+</script>
+
+
+
+    
+    
+    
+
+<div class="drawer drawer-left drawer-primary d-print-none" data-region="fixed-drawer" id="theme_boost-drawers-primary" data-preference="" data-state="show-drawer-primary" data-forceopen="0" data-close-on-resize="1" aria-hidden="true">
+    <div class="drawerheader">
+        
+        
+    </div>
+    <div class="drawercontent drag-container" data-usertour="scroller">
+                
+
+    </div>
+</div>
+        <div class="drawer drawer-left show d-print-none scrolled" data-region="fixed-drawer" id="theme_boost-drawers-courseindex" data-preference="drawer-open-index" data-state="show-drawer-left" data-forceopen="0" data-close-on-resize="0">
+    
+    <div class="drawercontent drag-container" data-usertour="scroller">
+                        <nav id="courseindex" class="courseindex">
+    <div id="courseindex-content">
+        
+    </div>
+</nav>
+
+    </div>
+</div>
+    <div id="page" data-region="mainpage" data-usertour="scroller" class="drawers show-drawer-left drag-container">
+
+        <header id="page-header" class="moove-container-fluid py-4">
+    <div class="w-100">
+        <div class="d-flex flex-wrap">
+            <div class="ms-auto d-flex">
+                
+            </div>
+            <div id="course-header">
+                
+            </div>
+        </div>
+        <div class="d-flex align-items-center">
+                    <div class="me-auto">
+                        <div class="page-context-header d-flex flex-wrap align-items-center mb-2">
+    <div class="page-header-image">
+        
+    </div>
+    <div class="page-header-headings">
+        <h1 class="h2 mb-0">2.	Настройка обмена маршрутной информацией по протоколу BGP между маршрутизаторами</h1>
+    </div>
+</div>
+                    </div>
+            <div class="header-actions-container ms-auto" data-region="header-actions-container">
+                    <div class="header-action ms-2"><span class="completion-status text-success">
+            <i class="fa fa-check"></i> <span>Готово</span>
+        </span></div>
+                    <div class="d-none d-md-block" id="page-navbar">
+                        <nav aria-label="Панель навигации">
+    <ol class="breadcrumb">
+                <li class="breadcrumb-item">
+                    <a href="https://edunet.au-team.ru/course/view.php?id=117" title="Интенсив РЧ СиСА">
+                        РЧ2027 СиСА
+                    </a>
+                </li>
+        
+                <li class="breadcrumb-item">
+                    <a href="https://edunet.au-team.ru/course/section.php?id=983" data-section-name-for="983">
+                        Модуль Б. Настройка технических и программных средств информационно-коммуникационных систем
+                    </a>
+                </li>
+        
+                <li class="breadcrumb-item">
+                    <span>
+                        2.	Настройка обмена маршрутной информацией по протоколу BGP между маршрутизаторами
+                    </span>
+                </li>
+        </ol>
+</nav>
+                    </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+        <div id="topofscroll" class="main-inner">
+            <div class="drawer-toggles d-flex">
+                    <div class="drawer-toggler drawer-left-toggle open-nav d-print-none">
+                        <button class="btn icon-no-margin" data-toggler="drawers" data-action="toggle" data-target="theme_boost-drawers-courseindex" data-toggle="tooltip" data-placement="right" title="Открыть оглавление курса">
+                            <span class="sr-only">Открыть оглавление курса</span>
+                            <i class="icon fa fa-list deprecated deprecated-core:t/index_drawer fa-fw " aria-hidden="true"></i>
+                        </button>
+                    </div>
+            </div>
+
+            <div id="page-content" class="pb-3 d-print-block">
+                <div id="region-main-box">
+                    <div id="region-main">
+
+                        <span class="notifications" id="user-notifications"></span>
+                            <span id="maincontent"></span>
+                            <div class="activity-header" data-for="page-activity-header">
+                                    <div data-region="activity-information" data-activityname="2.	Настройка обмена маршрутной информацией по протоколу BGP между маршрутизаторами" class="activity-information">
+    <div data-region="activity-details" class="activity-details">
+                    <div class="completion-info" data-region="completion-info">
+                        <div class="automatic-completion-conditions" data-region="completionrequirements" role="region" aria-label="Требования для выполнения 2.	Настройка обмена маршрутной информацией по протоколу BGP между маршрутизаторами">
+                            <div class="automatic-completion-title"><strong>Условия для выполнения:</strong></div>
+                            <ul class="activity-completion-list">
+                                        <li>
+                                            <div class="automatic-completion-is-complete">
+                                                <i class="icon fa fa-check fa-fw " aria-hidden="true"></i>
+                                                <strong>Выполнено:</strong>&nbsp;<span class="fw-normal">Просмотреть</span>
+                                            </div>
+                                        </li>
+                            </ul>
+                        </div>
+                    </div>
+    </div>
+</div>
+                                </div>
+                        <div role="main"><div class="box py-3 generalbox center clearfix"><div class="no-overflow"><h3>Задание:</h3>
+<p>2. &nbsp; &nbsp;Настройка обмена маршрутной информацией по протоколу BGP между маршрутизаторами GW-*:</p>
+<ul>
+<li>a. &nbsp; &nbsp;В качестве ASN используйте 64499 (AS Провайдера);</li>
+<li>b. &nbsp; &nbsp;Доступ в Интернет предоставляется через GW-CORE. Маршруты необходимо передавать по iBGP;</li>
+<li>c. &nbsp; &nbsp;Используйте dummy/loopback интерфейсы для установления соседства по iBGP;</li>
+<li>d. &nbsp; &nbsp;В качестве IGP используйте протокол IS-IS;
+<ul>
+<li>i. &nbsp; &nbsp;Используйте маршрутизацию в пределах одной зоны;</li>
+<li>ii. &nbsp; &nbsp;Используйте адреса dummy/loopback в качестве System-ID;</li>
+</ul>
+</li>
+<li>e. &nbsp; &nbsp;RID (router-id) BGP должен соответствовать адресу dummy/loopback интерфейса устройства, использующегося для обмена по iBGP;</li>
+<li>f. &nbsp; &nbsp;Передавать все маршруты запрещено;</li>
+<li>g. &nbsp; &nbsp;GW-1, GW-2 и GW-3 маршрут по умолчанию должны получать по BGP от GW-CORE.</li>
+</ul>
+<p></p>
+<h3>Общее пояснение к заданию:</h3>
+<p>Требуется настроить BGP в пределах одной автономной системы (AS 64499):</p>
+<ul>
+<li><strong>GW-CORE</strong> — центральный маршрутизатор, <strong>GW-1, GW-2, GW-3</strong> — маршрутизаторы доступа.</li>
+</ul>
+<p>Ключевые моменты:</p>
+<ul>
+<li>Все iBGP-сессии устанавливаются через loopback-интерфейсы, для чего предварительно обеспечивается IP-связность этих адресов с помощью IS-IS (L1, одна зона).</li>
+<li>BGP router-id каждого маршрутизатора совпадает с адресом его loopback.</li>
+<li>GW-CORE анонсирует только маршрут по умолчанию (0.0.0.0/0) трём маршрутизаторам доступа, которые используют его как шлюз последней надежды.</li>
+<li>Передача любых других маршрутов запрещена.</li>
+</ul>
+<p>Такая схема не требует полносвязной iBGP-сессии, так как обмен ограничен одним маршрутом по умолчанию.</p>
+<p></p>
+<h3>Вариант реализации:</h3>
+<p></p>
+<h4>GW-CORE (Альт Сервер 11):</h4>
+<ul>
+<li>Включаем пересылку пакетов (<strong>forwarding</strong>):</li>
+</ul>
+<pre class="language-markup"><code>[root@gw-core ~]# sed -i "s/net.ipv4.ip_forward = 0/net.ipv4.ip_forward = 1/g" /etc/net/sysctl.conf
+[root@gw-core ~]# </code></pre>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li>Перезагружаем службу&nbsp;<strong>network</strong> для применения изменений:</li>
+</ul>
+</li>
+</ul>
+<pre class="language-markup"><code>[root@gw-core ~]# systemctl restart network
+[root@gw-core ~]# </code></pre>
+<ul>
+<li>Проверяем <strong>forwarding</strong>:</li>
+</ul>
+<pre class="language-markup"><code>[root@gw-core ~]# sysctl net.ipv4.ip_forward
+net.ipv4.ip_forward = 1
+[root@gw-core ~]# </code></pre>
+<ul id="yui_3_18_1_1_1790769499773_250">
+<li id="yui_3_18_1_1_1790769499773_249">Устанавливаем пакет&nbsp;<strong>frr</strong>:</li>
+</ul>
+<pre class="language-markup"><code>[root@gw-core ~]# apt-get update &amp;&amp; apt-get install -y frr</code></pre>
+<div class="el-p">
+<ul>
+<li dir="auto">Включаем необходимые демоны в FRRouting через&nbsp;<strong>/etc/frr/daemons</strong>:
+<ul>
+<li dir="auto"><strong>bgpd</strong>&nbsp;- для BGP;</li>
+<li dir="auto"><strong>isisd</strong> - для IS-IS.</li>
+</ul>
+</li>
+</ul>
+<pre class="language-markup"><code>[root@gw-core ~]# sed -i 's/bgpd=no/bgpd=yes/g' /etc/frr/daemons
+[root@gw-core ~]# sed -i 's/isisd=no/isisd=yes/g' /etc/frr/daemons
+[root@gw-core ~]# </code></pre>
+</div>
+<ul>
+<li>Включаем и добавляем в автозагрузку службу&nbsp;<strong>frr</strong>:</li>
+</ul>
+<pre class="language-markup"><code>[root@gw-core ~]# systemctl enable --now frr
+Synchronizing state of frr.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable frr
+Created symlink '/etc/systemd/system/multi-user.target.wants/frr.service' → '/usr/lib/systemd/system/frr.service'.
+[root@gw-core ~]#</code></pre>
+<ul>
+<li>Проверяем запуск демонов&nbsp;для <strong>bgp</strong> и <strong>isis</strong>:</li>
+</ul>
+<pre class="language-markup"><code>[root@gw-core ~]# ss -tulpn | grep -E 'bgp|isis'
+tcp   LISTEN 0      3            127.0.0.1:2605      0.0.0.0:*    users:(("bgpd",pid=4412,fd=18))   
+tcp   LISTEN 0      3            127.0.0.1:2608      0.0.0.0:*    users:(("isisd",pid=4419,fd=12))  
+[root@gw-core ~]# </code></pre>
+<ul id="yui_3_18_1_1_1790769499773_272">
+<li id="yui_3_18_1_1_1790769499773_271">Переходим во&nbsp;<strong>vtysh</strong> - в интегрированную оболочку для управления демонами FRR:</li>
+</ul>
+<pre class="language-markup"><code>[root@gw-core ~]# vtysh
+
+Hello, this is FRRouting (version 10.2.2).
+Copyright 1996-2005 Kunihiro Ishiguro, et al.
+
+gw-core.ssa.prof# </code></pre>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li>Настраиваем <strong>IS-IS</strong>:
+<ul>
+<li>Типичный вид NSAP-адреса в ISIS - 49.0000.0100.1001.0003.00, где:
+<ul>
+<li id="yui_3_18_1_1_1792477159543_238"><strong id="yui_3_18_1_1_1792477159543_237">49</strong>&nbsp;(AFI) означает частный характер сети;</li>
+<li>следующая&nbsp;<strong>группа цифр</strong>&nbsp;это номер зоны IS-IS;</li>
+<li>далее&nbsp;<strong>три группы по 4 цифры</strong>&nbsp;— это уникальный, в рамках сети, идентификатор (System-ID);</li>
+<li><strong>последние две цифры</strong>&nbsp;— n-селектор (SEL), всегда должны быть равны нулю.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<pre class="language-markup"><code>gw-core.ssa.prof# configure terminal 
+gw-core.ssa.prof(config)# router isis 1
+gw-core.ssa.prof(config-router)# is-type level-1
+gw-core.ssa.prof(config-router)# net 49.0000.0440.4404.4044.00
+gw-core.ssa.prof(config-router)# metric-style wide
+gw-core.ssa.prof(config-router)# exit
+gw-core.ssa.prof(config)# interface dummy0
+gw-core.ssa.prof(config-if)# ip router isis 1
+gw-core.ssa.prof(config-if)# exit
+gw-core.ssa.prof(config)# interface ens20 
+gw-core.ssa.prof(config-if)# ip router isis 1
+gw-core.ssa.prof(config-if)# exit
+gw-core.ssa.prof(config)# interface ens21 
+gw-core.ssa.prof(config-if)# ip router isis 1
+gw-core.ssa.prof(config-if)# exit
+gw-core.ssa.prof(config)# interface ens22
+gw-core.ssa.prof(config-if)# ip router isis 1
+gw-core.ssa.prof(config-if)# exit
+gw-core.ssa.prof(config)#</code></pre>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li>Настраиваем <strong>BGP</strong>, где:
+<ul>
+<li><strong>11.11.11.11</strong> - IP-адрес loopback-интерфейса <strong>GW-1</strong>;</li>
+<li><strong>22.22.22.22</strong> - IP-адрес loopback-интерфейса <strong>GW-2</strong>;</li>
+<li><strong>33.33.33.33</strong> - IP-адрес loopback-интерфейса <strong>GW-3</strong>.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<pre class="language-markup"><code>gw-core.ssa.prof(config)# router bgp 64499
+gw-core.ssa.prof(config-router)# bgp router-id 44.44.44.44
+gw-core.ssa.prof(config-router)# no bgp ebgp-requires-policy
+gw-core.ssa.prof(config-router)# neighbor 11.11.11.11 remote-as 64499
+gw-core.ssa.prof(config-router)# neighbor 22.22.22.22 remote-as 64499
+gw-core.ssa.prof(config-router)# neighbor 33.33.33.33 remote-as 64499
+gw-core.ssa.prof(config-router)# address-family ipv4 unicast
+gw-core.ssa.prof(config-router-af)# neighbor 11.11.11.11 default-originate
+gw-core.ssa.prof(config-router-af)# neighbor 22.22.22.22 default-originate
+gw-core.ssa.prof(config-router-af)# neighbor 33.33.33.33 default-originate
+gw-core.ssa.prof(config-router-af)# exit
+gw-core.ssa.prof(config-router)# exit
+gw-core.ssa.prof(config)# exit
+gw-core.ssa.prof# write
+Note: this version of vtysh never writes vtysh.conf
+Building Configuration...
+Integrated configuration saved to /etc/frr/frr.conf
+[OK]
+gw-core.ssa.prof# exit
+[root@gw-core ~]#</code></pre>
+<p></p>
+<h4>GW-1 (EcoRouterOS-Pesto):</h4>
+<ul>
+<li id="yui_3_18_1_1_1790769499773_311">Настраиваем <strong>IS-IS</strong>:</li>
+</ul>
+<pre class="language-markup"><code>gw-1&gt;enable 
+gw-1#configure terminal 
+Enter configuration commands, one per line.  End with CNTL/Z.
+gw-1(config)#router isis 1
+gw-1(config-router)#is-type level-1
+gw-1(config-router)#net 49.0000.0110.1101.1011.00
+gw-1(config-router)#metric-style wide
+gw-1(config-router)#exit
+gw-1(config)#interface int0
+gw-1(config-if)#ip router isis 1
+gw-1(config-if)#
+2026-09-30 12:12:07      INFO      IS-IS LAN neighbor [int0-0440.4404.4044] Level 1 state UP
+
+gw-1(config-if)#exit
+gw-1(config)#interface loopback.0
+gw-1(config-if-loopback)#ip router isis 1
+gw-1(config-if-loopback)#exit
+gw-1(config)#exit
+gw-1#write memory 
+Building configuration...
+
+gw-1#</code></pre>
+<ul>
+<li id="yui_3_18_1_1_1790769499773_319">Проверяем п<span class="YPkS7KbdpWfGdYKd3QB9" data-src-align="0:35">ути IS-IS к промежуточным системам и маршруты по IS-IS:</span>
+<ul>
+<li>
+<blockquote><span class="YPkS7KbdpWfGdYKd3QB9" data-src-align="0:35"><strong>show isis topology</strong> - выводит информацию о содержимом в базе данных топологии</span></blockquote>
+</li>
+</ul>
+</li>
+</ul>
+<pre class="language-markup"><code>gw-1#show isis topology 
+
+Area 1:
+IS-IS paths to level-1 routers
+System Id            Metric     Next-Hop             Interface   SNPA
+0110.1101.1011       --
+0440.4404.4044       10         0440.4404.4044       int0        bc24.115d.a01c
+
+gw-1#show ip route isis 
+IP Route Table for VRF "default"
+i L1    34.95.33.0/24 [115/20] via 84.212.78.1, int0, 00:01:29
+i L1    44.44.44.44/32 [115/20] via 84.212.78.1, int0, 00:01:29
+i L1    63.27.18.0/23 [115/20] via 84.212.78.1, int0, 00:01:29
+
+Gateway of last resort is not set
+gw-1#</code></pre>
+<ul id="yui_3_18_1_1_1790769499773_325">
+<li id="yui_3_18_1_1_1790769499773_324">Настраиваем <strong>BGP</strong>:</li>
+</ul>
+<pre class="language-markup"><code>gw-1#configure terminal 
+Enter configuration commands, one per line.  End with CNTL/Z.
+gw-1(config)#router bgp 64499
+gw-1(config-router)#bgp router-id 11.11.11.11
+gw-1(config-router)#neighbor 44.44.44.44 remote-as 64499
+gw-1(config-router)#neighbor 44.44.44.44 update-source loopback.0
+gw-1(config-router)#
+2026-09-30 12:15:22      INFO      BGP Neighbor 44.44.44.44 state UP
+
+gw-1(config-router)#exit
+gw-1(config)#exit
+gw-1#write memory 
+Building configuration...
+
+gw-1#</code></pre>
+<ul>
+<li>Проверяем установление соседства по BGP и получение маршрута по умолчанию:
+<ul>
+<li>
+<blockquote><strong>show ip bgp summary</strong> - отображает состояние всех соединений BGP</blockquote>
+</li>
+</ul>
+</li>
+</ul>
+<pre class="language-markup"><code>gw-1#show ip bgp summary 
+BGP router identifier 11.11.11.11, local AS number 64499
+BGP table version is 2
+1 BGP AS-PATH entries
+0 BGP community entries
+
+Neighbor        V    AS     MsgRcv    MsgSen    TblVer  InQ   OutQ   Up/Down   State/PfxRcd
+-------------------------------------------------------------------------------------------
+44.44.44.44     4    64499  5         3         2       0     0      00:00:54     1
+
+Total number of neighbors 1
+
+Total number of Established sessions 1
+gw-1#show ip route 
+Codes: C - connected, S - static, R - RIP, B - BGP
+       O - OSPF, IA - OSPF inter area
+       N - NHRP
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, L1 - IS-IS level-1, L2 - IS-IS level-2, ia - IS-IS inter area
+       * - candidate default
+
+IP Route Table for VRF "default"
+Gateway of last resort is 44.44.44.44 to network 0.0.0.0
+
+B*      0.0.0.0/0 [200/0] via 44.44.44.44 (recursive  via 84.212.78.1), 00:00:57
+C       11.11.11.11/32 is directly connected, loopback.0
+i L1    34.95.33.0/24 [115/20] via 84.212.78.1, int0, 00:03:31
+i L1    44.44.44.44/32 [115/20] via 84.212.78.1, int0, 00:03:31
+i L1    63.27.18.0/23 [115/20] via 84.212.78.1, int0, 00:03:31
+C       84.212.78.0/27 is directly connected, int0
+gw-1#</code></pre>
+<p></p>
+<h4>GW-2 (EcoRouterOS-Pesto):</h4>
+<ul>
+<li id="yui_3_18_1_1_1790769499773_311">Настраиваем&nbsp;<strong>IS-IS</strong>:</li>
+</ul>
+<pre class="language-markup"><code>gw-2&gt;enable 
+gw-2#configure terminal 
+Enter configuration commands, one per line.  End with CNTL/Z.
+gw-2(config)#router isis 1
+gw-2(config-router)#is-type level-1
+gw-2(config-router)#net 49.0000.0220.2202.2022.00
+gw-2(config-router)#metric-style wide
+gw-2(config-router)#exit
+gw-2(config)#interface int0
+gw-2(config-if)#ip router isis 1
+gw-2(config-if)#
+2026-09-30 12:18:52      INFO      IS-IS LAN neighbor [int0-0440.4404.4044] Level 1 state UP
+
+gw-2(config-if)#exit
+gw-2(config)#interface loopback.0
+gw-2(config-if-loopback)#ip router isis 1
+gw-2(config-if-loopback)#exit
+gw-2(config)#exit
+gw-2#write memory
+Building configuration...
+
+gw-2#</code></pre>
+<ul>
+<li id="yui_3_18_1_1_1790769499773_319">Проверяем п<span class="YPkS7KbdpWfGdYKd3QB9" data-src-align="0:35">ути IS-IS к промежуточным системам и маршруты по IS-IS:</span></li>
+</ul>
+<pre class="language-markup"><code>gw-2#show isis topology 
+
+Area 1:
+IS-IS paths to level-1 routers
+System Id            Metric     Next-Hop             Interface   SNPA
+0110.1101.1011       20         0440.4404.4044       int0        bc24.11a1.69fb
+0220.2202.2022       --
+0440.4404.4044       10         0440.4404.4044       int0        bc24.11a1.69fb
+
+gw-2#show ip route isis 
+IP Route Table for VRF "default"
+i L1    11.11.11.11/32 [115/30] via 63.27.18.1, int0, 00:00:14
+i L1    34.95.33.0/24 [115/20] via 63.27.18.1, int0, 00:00:14
+i L1    44.44.44.44/32 [115/20] via 63.27.18.1, int0, 00:00:14
+i L1    84.212.78.0/27 [115/20] via 63.27.18.1, int0, 00:00:14
+
+Gateway of last resort is not set
+gw-2#</code></pre>
+<ul id="yui_3_18_1_1_1790769499773_325">
+<li id="yui_3_18_1_1_1790769499773_324">Настраиваем&nbsp;<strong>BGP</strong>:
+<ul id="yui_3_18_1_1_1790769499773_325">
+<li>
+<blockquote><strong>neighbor 44.44.44.44 update-source loopback.0</strong> - явно указывает, с какого IP-адреса (в данном случае с адреса loopback-интерфейса) устройство должно отправлять BGP-сообщения и принимать обновления от соседа с IP-адресом 44.44.44.44</blockquote>
+</li>
+</ul>
+</li>
+</ul>
+<pre class="language-markup"><code>gw-2#configure terminal 
+Enter configuration commands, one per line.  End with CNTL/Z.
+gw-2(config)#router bgp 64499
+gw-2(config-router)#bgp router-id 22.22.22.22
+gw-2(config-router)#neighbor 44.44.44.44 remote-as 64499
+gw-2(config-router)#neighbor 44.44.44.44 update-source loopback.0
+gw-2(config-router)#exit
+gw-2(config)#
+2026-09-30 12:20:26      INFO      BGP Neighbor 44.44.44.44 state UP
+
+gw-2(config)#exit
+gw-2#write memory 
+Building configuration...
+
+gw-2#</code></pre>
+<ul>
+<li>Проверяем установление соседства по BGP и получение маршрута по умолчанию:</li>
+</ul>
+<pre class="language-markup"><code>gw-2#show ip bgp summary 
+BGP router identifier 22.22.22.22, local AS number 64499
+BGP table version is 1
+1 BGP AS-PATH entries
+0 BGP community entries
+
+Neighbor        V    AS     MsgRcv    MsgSen    TblVer  InQ   OutQ   Up/Down   State/PfxRcd
+-------------------------------------------------------------------------------------------
+44.44.44.44     4    64499  4         2         1       0     0      00:00:17     1
+
+Total number of neighbors 1
+
+Total number of Established sessions 1
+gw-2#show ip route 
+Codes: C - connected, S - static, R - RIP, B - BGP
+       O - OSPF, IA - OSPF inter area
+       N - NHRP
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, L1 - IS-IS level-1, L2 - IS-IS level-2, ia - IS-IS inter area
+       * - candidate default
+
+IP Route Table for VRF "default"
+Gateway of last resort is 44.44.44.44 to network 0.0.0.0
+
+B*      0.0.0.0/0 [200/0] via 44.44.44.44 (recursive  via 63.27.18.1), 00:00:18
+i L1    11.11.11.11/32 [115/30] via 63.27.18.1, int0, 00:01:19
+C       22.22.22.22/32 is directly connected, loopback.0
+i L1    34.95.33.0/24 [115/20] via 63.27.18.1, int0, 00:01:19
+i L1    44.44.44.44/32 [115/20] via 63.27.18.1, int0, 00:01:19
+C       63.27.18.0/23 is directly connected, int0
+i L1    84.212.78.0/27 [115/20] via 63.27.18.1, int0, 00:01:19
+gw-2#</code></pre>
+<p></p>
+<h4>GW-3 (EcoRouterOS-Pesto):</h4>
+<ul>
+<li id="yui_3_18_1_1_1790769499773_311">Настраиваем&nbsp;<strong>IS-IS</strong>:</li>
+</ul>
+<pre class="language-markup"><code>gw-3&gt;enable 
+gw-3#configure terminal 
+Enter configuration commands, one per line.  End with CNTL/Z.
+gw-3(config)#router isis 1
+gw-3(config-router)#is-type level-1
+gw-3(config-router)#net 49.0000.0330.3303.3033.00
+gw-3(config-router)#metric-style wide
+gw-3(config-router)#exit
+gw-3(config)#interface int0
+gw-3(config-if)#ip router isis 1
+gw-3(config-if)#
+2026-09-30 12:21:58      INFO      IS-IS LAN neighbor [int0-0440.4404.4044] Level 1 state UP
+
+gw-3(config-if)#exit
+gw-3(config)#interface loopback.0
+gw-3(config-if-loopback)#ip router isis 1
+gw-3(config-if-loopback)#exit
+gw-3(config)#exit
+gw-3#write memory 
+Building configuration...
+
+gw-3#</code></pre>
+<ul>
+<li id="yui_3_18_1_1_1790769499773_319">Проверяем п<span class="YPkS7KbdpWfGdYKd3QB9" data-src-align="0:35">ути IS-IS к промежуточным системам и маршруты по IS-IS:</span></li>
+</ul>
+<pre class="language-markup"><code>gw-3#show isis topology 
+
+Area 1:
+IS-IS paths to level-1 routers
+System Id            Metric     Next-Hop             Interface   SNPA
+0110.1101.1011       20         0440.4404.4044       int0        bc24.11ba.9689
+0220.2202.2022       20         0440.4404.4044       int0        bc24.11ba.9689
+0330.3303.3033       --
+0440.4404.4044       10         0440.4404.4044       int0        bc24.11ba.9689
+
+gw-3#show ip route isis 
+IP Route Table for VRF "default"
+i L1    11.11.11.11/32 [115/30] via 34.95.33.1, int0, 00:00:03
+i L1    22.22.22.22/32 [115/30] via 34.95.33.1, int0, 00:00:03
+i L1    44.44.44.44/32 [115/20] via 34.95.33.1, int0, 00:00:03
+i L1    63.27.18.0/23 [115/20] via 34.95.33.1, int0, 00:00:03
+i L1    84.212.78.0/27 [115/20] via 34.95.33.1, int0, 00:00:03
+
+Gateway of last resort is not set
+gw-3#</code></pre>
+<ul id="yui_3_18_1_1_1790769499773_325">
+<li id="yui_3_18_1_1_1790769499773_324">Настраиваем&nbsp;<strong>BGP</strong>:</li>
+</ul>
+<pre class="language-markup"><code>gw-3#configure terminal 
+Enter configuration commands, one per line.  End with CNTL/Z.
+gw-3(config)#router bgp 64499
+gw-3(config-router)#bgp router-id 33.33.33.33
+gw-3(config-router)#neighbor 44.44.44.44 remote-as 64499
+gw-3(config-router)#neighbor 44.44.44.44 update-source loopback.0
+gw-3(config-router)#exit
+gw-3(config)#
+2026-09-30 12:23:15      INFO      BGP Neighbor 44.44.44.44 state UP
+
+gw-3(config)#exit
+gw-3#write memory 
+Building configuration...
+
+gw-3#</code></pre>
+<ul>
+<li>Проверяем установление соседства по BGP и получение маршрута по умолчанию:</li>
+</ul>
+<pre class="language-markup"><code>gw-3#show ip bgp summary 
+BGP router identifier 33.33.33.33, local AS number 64499
+BGP table version is 2
+1 BGP AS-PATH entries
+0 BGP community entries
+
+Neighbor        V    AS     MsgRcv    MsgSen    TblVer  InQ   OutQ   Up/Down   State/PfxRcd
+-------------------------------------------------------------------------------------------
+44.44.44.44     4    64499  4         3         2       0     0      00:00:34     1
+
+Total number of neighbors 1
+
+Total number of Established sessions 1
+gw-3#show ip route 
+Codes: C - connected, S - static, R - RIP, B - BGP
+       O - OSPF, IA - OSPF inter area
+       N - NHRP
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, L1 - IS-IS level-1, L2 - IS-IS level-2, ia - IS-IS inter area
+       * - candidate default
+
+IP Route Table for VRF "default"
+Gateway of last resort is 44.44.44.44 to network 0.0.0.0
+
+B*      0.0.0.0/0 [200/0] via 44.44.44.44 (recursive  via 34.95.33.1), 00:00:41
+i L1    11.11.11.11/32 [115/30] via 34.95.33.1, int0, 00:01:17
+i L1    22.22.22.22/32 [115/30] via 34.95.33.1, int0, 00:01:17
+C       33.33.33.33/32 is directly connected, loopback.0
+C       34.95.33.0/24 is directly connected, int0
+i L1    44.44.44.44/32 [115/20] via 34.95.33.1, int0, 00:01:17
+i L1    63.27.18.0/23 [115/20] via 34.95.33.1, int0, 00:01:17
+i L1    84.212.78.0/27 [115/20] via 34.95.33.1, int0, 00:01:17
+gw-3#</code></pre>
+<p></p>
+<h4>GW-CORE (Альт Сервер 11):</h4>
+<ul>
+<li>Проверяем маршруты полученные по IS-IS и установленные BGP-соседства:</li>
+</ul>
+<pre class="language-markup"><code>[root@gw-core ~]# vtysh
+
+Hello, this is FRRouting (version 10.2.2).
+Copyright 1996-2005 Kunihiro Ishiguro, et al.
+
+gw-core.ssa.prof# show ip route isis 
+Codes: K - kernel route, C - connected, L - local, S - static,
+       R - RIP, O - OSPF, I - IS-IS, B - BGP, E - EIGRP, N - NHRP,
+       T - Table, v - VNC, V - VNC-Direct, A - Babel, F - PBR,
+       f - OpenFabric, t - Table-Direct,
+       &gt; - selected route, * - FIB route, q - queued, r - rejected, b - backup
+       t - trapped, o - offload failure
+
+I&gt;* 11.11.11.11/32 [115/20] via 84.212.78.10, ens20, weight 1, 00:12:18
+I&gt;* 22.22.22.22/32 [115/20] via 63.27.18.57, ens21, weight 1, 00:05:37
+I&gt;* 33.33.33.33/32 [115/20] via 34.95.33.229, ens22, weight 1, 00:02:36
+I   34.95.33.0/24 [115/20] via 34.95.33.229, ens22 inactive, weight 1, 00:02:36
+I   63.27.18.0/23 [115/20] via 63.27.18.57, ens21 inactive, weight 1, 00:05:37
+I   84.212.78.0/27 [115/20] via 84.212.78.10, ens20 inactive, weight 1, 00:12:18
+gw-core.ssa.prof# show ip bgp summary 
+
+IPv4 Unicast Summary:
+BGP router identifier 44.44.44.44, local AS number 64499 VRF default vrf-id 0
+BGP table version 0
+RIB entries 0, using 0 bytes of memory
+Peers 3, using 71 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+11.11.11.11     4      64499        21        24        0    0    0 00:09:37            0        1 N/A
+22.22.22.22     4      64499        11        13        0    0    0 00:04:42            0        1 N/A
+33.33.33.33     4      64499         5         7        0    0    0 00:01:51            0        1 N/A
+
+Total number of neighbors 3
+gw-core.ssa.prof# exit
+[root@gw-core ~]# </code></pre></div></div></div>
+                        <div class="card activity-navigation mt-4">
+    <div class="card-body">
+        <div class="row">
+    <div class="col-md-4">                <div id="prev-activity">
+                        <div class="larrow">
+                            <i class="icon-arrow-left"></i>
+                        </div>
+                        
+                </div>
+</div>
+    <div class="col-md-4">                <div class="mdl-align">
+                    <div class="urlselect">
+    
+</div>
+
+                </div>
+</div>
+    <div class="col-md-4">                <div id="next-activity">
+                        
+                        <div class="rarrow">
+                            <i class="icon-arrow-right"></i>
+                        </div>
+                </div>
+</div>
+</div>
+    </div>
+</div>
+                        
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer id="page-footer" class="footer-popover">
+        <div class="moove-container-fluid footer-columns">
+            <div class="row">
+                <div class="col-md-4 column-left">
+                        
+    
+                </div>
+                <div class="col-md-4 column-center">
+                        
+    
+                    
+    
+                    
+    
+                    <div class="tool_usertours-resettourcontainer"></div>
+                </div>
+            </div>
+        </div>
+    
+        <div class="footer-content-debugging footer-dark bg-dark text-light">
+            <div class="moove-container-fluid footer-dark-inner">
+                
+            </div>
+        </div>
+    
+        
+        <div class="footer-content-popover container" data-region="footer-content-popover">
+                <div class="footer-section p-3 border-bottom">
+    
+                </div>
+            <div class="footer-section p-3">
+                
+            </div>
+        </div>
+    
+    </footer>
+    
+    
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','<a href="https://mc.yandex.ru/metrika/tag.js?id=108983562'" class="_blanktarget">https://mc.yandex.ru/metrika/tag.js?id=108983562'</a>, 'ym');
+
+    ym(108983562, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/108983562" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter --><script>
+//<![CDATA[
+var require = {
+    baseUrl : 'https://edunet.au-team.ru/lib/requirejs.php/1792073664/',
+    // We only support AMD modules with an explicit define() statement.
+    enforceDefine: true,
+    skipDataMain: true,
+    waitSeconds : 0,
+
+    paths: {
+        jquery: 'https://edunet.au-team.ru/lib/javascript.php/1792073664/lib/jquery/jquery-3.7.1.min',
+        jqueryui: 'https://edunet.au-team.ru/lib/javascript.php/1792073664/lib/jquery/ui-1.14.1/jquery-ui.min',
+        jqueryprivate: 'https://edunet.au-team.ru/lib/javascript.php/1792073664/lib/requirejs/jquery-private'
+    },
+
+    // Custom jquery config map.
+    map: {
+      // '*' means all modules will get 'jqueryprivate'
+      // for their 'jquery' dependency.
+      '*': { jquery: 'jqueryprivate' },
+
+      // 'jquery-private' wants the real jQuery module
+      // though. If this line was not here, there would
+      // be an unresolvable cyclic dependency.
+      jqueryprivate: { jquery: 'jquery' }
+    }
+};
+
+//]]>
+</script>
+<script src="./BGP_ISIS_files/javascript(6).php"></script>
+<script>
+//<![CDATA[
+M.util.js_pending("core/first");
+require(['core/first'], function() {
+require(['core/prefetch'])
+;
+M.util.js_pending('filter_mathjaxloader/loader'); require(['filter_mathjaxloader/loader'], function(amd) {amd.configure({"mathjaxurl":"https:\/\/cdn.jsdelivr.net\/npm\/mathjax@4.0.0\/tex-mml-chtml.js","mathjaxconfig":"","lang":"ru"}); M.util.js_complete('filter_mathjaxloader/loader');});;
+require(["media_videojs/loader"], function(loader) {
+    loader.setUp('ru');
+});;
+M.util.js_pending('core_courseformat/courseeditor'); require(['core_courseformat/courseeditor'], function(amd) {amd.setViewFormat("117", {"editing":false,"supportscomponents":true,"statekey":"1795461650_1796567151","overriddenStrings":[]}); M.util.js_complete('core_courseformat/courseeditor');});;
+
+require(['core_courseformat/local/courseindex/placeholder'], function(component) {
+    component.init('#course-index-placeholder');
+});
+;
+
+require(['core_courseformat/local/courseindex/drawer'], function(component) {
+    component.init('#courseindex');
+});
+;
+M.util.js_pending('core_courseformat/local/content/activity_header'); require(['core_courseformat/local/content/activity_header'], function(amd) {amd.init(); M.util.js_complete('core_courseformat/local/content/activity_header');});;
+
+    require(['theme_moove/accessibilitybar'], function(AccessibilityBar) {
+        AccessibilityBar.init();
+    });
+;
+
+    require(['core/moremenu'], function(moremenu) {
+        moremenu(document.querySelector('#moremenu-6b1571ff5a82c-navbar-nav'));
+    });
+;
+
+    require(['theme_moove/darkmode'], function(DarkMode) {
+        DarkMode.init();
+    });
+;
+
+    require(['jquery', 'theme_moove/mylearning'], function($, MyLearning) {
+        var container = $('#nav-mylearning-popover-container');
+
+        var myLearning = new MyLearning(container);
+
+        myLearning.registerEventListeners();
+    });
+;
+
+require(['jquery', 'message_popup/notification_popover_controller'], function($, Controller) {
+    var container = $('#nav-notification-popover-container');
+    var controller = new Controller(container);
+    controller.registerEventListeners();
+    controller.registerListNavigationEventListeners();
+});
+;
+
+require(
+[
+    'jquery',
+    'core_message/message_popover'
+],
+function(
+    $,
+    Popover
+) {
+    var toggle = $('#message-drawer-toggle-6b1571ff65d046b1571ff5ee664');
+    Popover.init(toggle);
+});
+;
+
+    require(['core/usermenu', 'theme_moove/accessibilitysettings'], function(UserMenu, AccessibilitySettings) {
+        UserMenu.init();
+
+        AccessibilitySettings.init();
+    });
+;
+
+M.util.js_pending('theme_boost/drawers:load');
+require(['theme_boost/drawers'], function() {
+    M.util.js_complete('theme_boost/drawers:load');
+});
+;
+
+    require(['theme_boost/courseindexdrawercontrols'], function(component) {
+    component.init('courseindexdrawercontrols');
+    });
+;
+
+M.util.js_pending('theme_boost/drawers:load');
+require(['theme_boost/drawers'], function() {
+    M.util.js_complete('theme_boost/drawers:load');
+});
+;
+
+        require(['jquery', 'core/custom_interaction_events'], function($, CustomEvents) {
+            CustomEvents.define('#jump-to-activity', [CustomEvents.events.accessibleChange]);
+            $('#jump-to-activity').on(CustomEvents.events.accessibleChange, function() {
+                if ($(this).val()) {
+                    $('#url_select_f6b1571ff5ee665').submit();
+                }
+            });
+        });
+    ;
+
+    require(['theme_boost/footer-popover'], function(FooterPopover) {
+    FooterPopover.init();
+    });
+;
+
+require(['jquery', 'core_message/message_drawer'], function($, MessageDrawer) {
+    var root = $('#message-drawer-6b1571ff72ef26b1571ff5ee666');
+    MessageDrawer.init(root, '6b1571ff72ef26b1571ff5ee666', false);
+});
+;
+
+M.util.js_pending('theme_boost/loader');
+require(['theme_boost/loader', 'theme_boost/drawer'], function(Loader, Drawer) {
+    Drawer.init();
+    M.util.js_complete('theme_boost/loader');
+});
+;
+M.util.js_pending('core/notification'); require(['core/notification'], function(amd) {amd.init(2473, []); M.util.js_complete('core/notification');});;
+M.util.js_pending('core/log'); require(['core/log'], function(amd) {amd.setConfig({"level":"warn"}); M.util.js_complete('core/log');});;
+M.util.js_pending('core/page_global'); require(['core/page_global'], function(amd) {amd.init(); M.util.js_complete('core/page_global');});;
+M.util.js_pending('core/utility'); require(['core/utility'], function(amd) {M.util.js_complete('core/utility');});;
+M.util.js_pending('core/storage_validation'); require(['core/storage_validation'], function(amd) {amd.init(1796563976); M.util.js_complete('core/storage_validation');});
+    M.util.js_complete("core/first");
+});
+//]]>
+</script>
+<script>
+//<![CDATA[
+M.str = {"moodle":{"lastmodified":"\u041f\u043e\u0441\u043b\u0435\u0434\u043d\u0435\u0435 \u0438\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u0435","name":"\u0418\u043c\u044f","error":"\u041e\u0448\u0438\u0431\u043a\u0430","info":"\u0418\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u044f","yes":"\u0414\u0430","no":"\u041d\u0435\u0442","cancel":"\u041e\u0442\u043c\u0435\u043d\u0430","confirm":"\u041f\u043e\u0434\u0442\u0432\u0435\u0440\u0434\u0438\u0442\u044c","areyousure":"\u0412\u044b \u0443\u0432\u0435\u0440\u0435\u043d\u044b?","closebuttontitle":"\u0417\u0430\u043a\u0440\u044b\u0442\u044c","unknownerror":"\u041d\u0435\u0438\u0437\u0432\u0435\u0441\u0442\u043d\u0430\u044f \u043e\u0448\u0438\u0431\u043a\u0430","file":"\u0424\u0430\u0439\u043b","url":"URL","collapseall":"\u0421\u0432\u0435\u0440\u043d\u0443\u0442\u044c \u0432\u0441\u0451","expandall":"\u0420\u0430\u0437\u0432\u0435\u0440\u043d\u0443\u0442\u044c \u0432\u0441\u0451"},"repository":{"type":"\u0422\u0438\u043f","size":"\u0420\u0430\u0437\u043c\u0435\u0440","invalidjson":"\u041d\u0435\u0432\u0435\u0440\u043d\u0430\u044f \u0441\u0442\u0440\u043e\u043a\u0430 JSON","nofilesattached":"\u041d\u0435 \u043f\u0440\u0438\u043a\u0440\u0435\u043f\u043b\u0435\u043d \u043d\u0438 \u043e\u0434\u0438\u043d \u0444\u0430\u0439\u043b","filepicker":"\u0412\u044b\u0431\u043e\u0440 \u0444\u0430\u0439\u043b\u0430","logout":"\u0412\u044b\u0445\u043e\u0434","nofilesavailable":"\u041d\u0435\u0442 \u043d\u0438 \u043e\u0434\u043d\u043e\u0433\u043e \u0444\u0430\u0439\u043b\u0430","norepositoriesavailable":"\u041a \u0441\u043e\u0436\u0430\u043b\u0435\u043d\u0438\u044e, \u043d\u0438 \u043e\u0434\u043d\u043e \u0438\u0437 \u0412\u0430\u0448\u0438\u0445 \u0442\u0435\u043a\u0443\u0449\u0438\u0445 \u0445\u0440\u0430\u043d\u0438\u043b\u0438\u0449 \u0444\u0430\u0439\u043b\u043e\u0432 \u043d\u0435 \u043c\u043e\u0436\u0435\u0442 \u0432\u0435\u0440\u043d\u0443\u0442\u044c \u0444\u0430\u0439\u043b\u044b \u0432 \u0437\u0430\u043f\u0440\u0430\u0448\u0438\u0432\u0430\u0435\u043c\u043e\u043c \u0444\u043e\u0440\u043c\u0430\u0442\u0435.","fileexistsdialogheader":"\u0424\u0430\u0439\u043b \u0441\u043e\u0437\u0434\u0430\u043d","fileexistsdialog_editor":"\u0424\u0430\u0439\u043b \u0441 \u044d\u0442\u0438\u043c \u0438\u043c\u0435\u043d\u0435\u043c \u0443\u0436\u0435 \u0431\u044b\u043b \u043f\u0440\u0438\u043a\u0440\u0435\u043f\u043b\u0435\u043d \u043a \u0440\u0435\u0434\u0430\u043a\u0442\u0438\u0440\u0443\u0435\u043c\u043e\u043c\u0443 \u0442\u0435\u043a\u0441\u0442\u0443","fileexistsdialog_filemanager":"\u0424\u0430\u0439\u043b \u0441 \u044d\u0442\u0438\u043c \u0438\u043c\u0435\u043d\u0435\u043c \u0443\u0436\u0435 \u0431\u044b\u043b \u043f\u0440\u0438\u043a\u0440\u0435\u043f\u043b\u0435\u043d","renameto":"\u041f\u0435\u0440\u0435\u0438\u043c\u0435\u043d\u043e\u0432\u0430\u0442\u044c \u0432 \u00ab{$a}\u00bb","referencesexist":"\u041d\u0430 \u044d\u0442\u043e\u0442 \u0444\u0430\u0439\u043b \u0435\u0441\u0442\u044c \u0441\u0441\u044b\u043b\u043a\u0438: {$a}","select":"\u0412\u044b\u0431\u0440\u0430\u0442\u044c","invalidfiletypetitle":"\u041d\u0435\u0434\u043e\u043f\u0443\u0441\u0442\u0438\u043c\u044b\u0439 \u0442\u0438\u043f \u0444\u0430\u0439\u043b\u0430"},"admin":{"confirmdeletecomments":"\u0412\u044b \u0443\u0432\u0435\u0440\u0435\u043d\u044b \u0432 \u0442\u043e\u043c, \u0447\u0442\u043e \u0441\u043e\u0431\u0438\u0440\u0430\u0435\u0442\u0435\u0441\u044c \u0443\u0434\u0430\u043b\u0438\u0442\u044c \u0432\u044b\u0431\u0440\u0430\u043d\u043d\u044b\u0435 \u043a\u043e\u043c\u043c\u0435\u043d\u0442\u0430\u0440\u0438\u0438?","confirmation":"\u041f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u0438\u0435"},"debug":{"debuginfo":"\u0418\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u044f \u043e\u0431 \u043e\u0442\u043b\u0430\u0434\u043a\u0435","line":"\u0421\u0442\u0440\u043e\u043a\u0430","stacktrace":"\u0422\u0440\u0430\u0441\u0441\u0438\u0440\u043e\u0432\u043a\u0438 \u0441\u0442\u0435\u043a\u0430"},"langconfig":{"labelsep":":"}};
+//]]>
+</script>
+<script>
+//<![CDATA[
+(function() {M.util.help_popups.setup(Y);
+ M.util.js_pending('random6b1571ff5ee667'); Y.on('domready', function() { M.util.js_complete("init");  M.util.js_complete('random6b1571ff5ee667'); });
+})();
+//]]>
+</script>
+
+    
+
+    <div id="drawer-6b1571ff72ef26b1571ff5ee666" class=" drawer bg-white hidden" aria-hidden="true" data-region="right-hand-drawer" role="dialog" tabindex="-1" aria-modal="true" aria-labelledby="message-drawer-header-6b1571ff72ef26b1571ff5ee666">
+            
+
+</div>
+</div><div id="yui3-css-stamp" style="position: absolute !important; visibility: hidden !important" class=""></div><div id="yui3-css-stamp" style="position: absolute !important; visibility: hidden !important" class=""></div>
+
+
+</body></html>
